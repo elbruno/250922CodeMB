@@ -1,0 +1,213 @@
+{
+  "summary": {
+    "total_tested": 39,
+    "successful": 6,
+    "failed": 33,
+    "success_rate": "15.4%"
+  },
+  "successful_connections": [
+    {
+      "url": "https://www.microsoft.com",
+      "status_code": 200,
+      "response_time": "1.12s",
+      "server": null
+    },
+    {
+      "url": "https://api.github.com",
+      "status_code": 403,
+      "response_time": "1.12s",
+      "server": null
+    },
+    {
+      "url": "https://nodejs.org",
+      "status_code": 200,
+      "response_time": "1.33s",
+      "server": null
+    },
+    {
+      "url": "https://pypi.org",
+      "status_code": 200,
+      "response_time": "0.34s",
+      "server": null
+    },
+    {
+      "url": "https://rubygems.org",
+      "status_code": 200,
+      "response_time": "1.06s",
+      "server": null
+    },
+    {
+      "url": "https://crates.io",
+      "status_code": 404,
+      "response_time": "1.30s",
+      "server": null
+    }
+  ],
+  "failed_connections": [
+    {
+      "url": "https://www.google.com",
+      "error_message": "Connection error: Cannot connect to host www.google.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.02s"
+    },
+    {
+      "url": "https://www.github.com",
+      "error_message": "Connection error: Cannot connect to host www.github.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.02s"
+    },
+    {
+      "url": "https://www.stackoverflow.com",
+      "error_message": "Connection error: Cannot connect to host www.stackoverflow.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.02s"
+    },
+    {
+      "url": "https://www.python.org",
+      "error_message": "Connection error: Cannot connect to host www.python.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.03s"
+    },
+    {
+      "url": "https://httpbin.org/get",
+      "error_message": "Connection error: Cannot connect to host httpbin.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.02s"
+    },
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "error_message": "Connection error: Cannot connect to host jsonplaceholder.typicode.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.03s"
+    },
+    {
+      "url": "https://api.openweathermap.org",
+      "error_message": "Connection error: Cannot connect to host api.openweathermap.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.05s"
+    },
+    {
+      "url": "https://reqres.in/api/users",
+      "error_message": "Connection error: Cannot connect to host reqres.in:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.05s"
+    },
+    {
+      "url": "https://docs.python.org",
+      "error_message": "Connection error: Cannot connect to host docs.python.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.11s"
+    },
+    {
+      "url": "https://docs.microsoft.com",
+      "error_message": "Connection error: Cannot connect to host docs.microsoft.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.12s"
+    },
+    {
+      "url": "https://developer.mozilla.org",
+      "error_message": "Connection error: Cannot connect to host developer.mozilla.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.12s"
+    },
+    {
+      "url": "https://www.w3schools.com",
+      "error_message": "Connection error: Cannot connect to host www.w3schools.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.12s"
+    },
+    {
+      "url": "https://aws.amazon.com",
+      "error_message": "Connection error: Cannot connect to host aws.amazon.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.13s"
+    },
+    {
+      "url": "https://azure.microsoft.com",
+      "error_message": "Connection error: Cannot connect to host azure.microsoft.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.14s"
+    },
+    {
+      "url": "https://cloud.google.com",
+      "error_message": "Connection error: Cannot connect to host cloud.google.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.15s"
+    },
+    {
+      "url": "https://www.digitalocean.com",
+      "error_message": "Connection error: Cannot connect to host www.digitalocean.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.15s"
+    },
+    {
+      "url": "https://www.heroku.com",
+      "error_message": "Connection error: Cannot connect to host www.heroku.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.18s"
+    },
+    {
+      "url": "https://www.npmjs.com",
+      "error_message": "Connection error: Cannot connect to host www.npmjs.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.19s"
+    },
+    {
+      "url": "https://www.nuget.org",
+      "error_message": "Connection error: Cannot connect to host www.nuget.org:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.19s"
+    },
+    {
+      "url": "https://www.linkedin.com",
+      "error_message": "Connection error: Cannot connect to host www.linkedin.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.26s"
+    },
+    {
+      "url": "https://www.twitter.com",
+      "error_message": "Connection error: Cannot connect to host www.twitter.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.31s"
+    },
+    {
+      "url": "https://www.reddit.com",
+      "error_message": "Connection error: Cannot connect to host www.reddit.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.30s"
+    },
+    {
+      "url": "https://discord.com",
+      "error_message": "Connection error: Cannot connect to host discord.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.32s"
+    },
+    {
+      "url": "https://slack.com",
+      "error_message": "Connection error: Cannot connect to host slack.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.36s"
+    },
+    {
+      "url": "https://news.ycombinator.com",
+      "error_message": "Connection error: Cannot connect to host news.ycombinator.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.34s"
+    },
+    {
+      "url": "https://www.techcrunch.com",
+      "error_message": "Connection error: Cannot connect to host www.techcrunch.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.40s"
+    },
+    {
+      "url": "https://www.theverge.com",
+      "error_message": "Connection error: Cannot connect to host www.theverge.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.48s"
+    },
+    {
+      "url": "https://arstechnica.com",
+      "error_message": "Connection error: Cannot connect to host arstechnica.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.48s"
+    },
+    {
+      "url": "https://www.facebook.com",
+      "error_message": "Connection error: Cannot connect to host www.facebook.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.49s"
+    },
+    {
+      "url": "https://www.youtube.com",
+      "error_message": "Connection error: Cannot connect to host www.youtube.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.50s"
+    },
+    {
+      "url": "https://www.instagram.com",
+      "error_message": "Connection error: Cannot connect to host www.instagram.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.51s"
+    },
+    {
+      "url": "https://www.tiktok.com",
+      "error_message": "Connection error: Cannot connect to host www.tiktok.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.53s"
+    },
+    {
+      "url": "https://www.snapchat.com",
+      "error_message": "Connection error: Cannot connect to host www.snapchat.com:443 ssl:default [No address associated with hostname]",
+      "response_time": "0.58s"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "dns_results": {
+    "successful": [
+      {
+        "hostname": "localhost",
+        "ip": "127.0.0.1"
+      },
+      {
+        "hostname": "127.0.0.1",
+        "ip": "127.0.0.1"
+      },
+      {
+        "hostname": "github.com",
+        "ip": "140.82.116.3"
+      },
+      {
+        "hostname": "api.github.com",
+        "ip": "140.82.116.6"
+      },
+      {
+        "hostname": "www.microsoft.com",
+        "ip": "23.37.18.39"
+      },
+      {
+        "hostname": "pypi.org",
+        "ip": "151.101.192.223"
+      }
+    ],
+    "failed": [
+      {
+        "hostname": "www.google.com",
+        "error": "[Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "hostname": "stackoverflow.com",
+        "error": "[Errno -3] Temporary failure in name resolution"
+      }
+    ]
+  },
+  "available_tools": [
+    "ping",
+    "nslookup",
+    "dig",
+    "curl",
+    "wget"
+  ],
+  "environment_type": "normal"
+}
